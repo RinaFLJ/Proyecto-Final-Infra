@@ -1,0 +1,8 @@
+# Entorno virtual y caché
+venv_scraper/
+__pycache__/
+
+# Archivos de datos masivos
+*.parquet
+*.csv
+datasets_benchmark/

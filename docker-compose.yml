@@ -1,0 +1,28 @@
+version: '3.8'
+
+services:
+  backend:
+    build: 
+      context: ./backend
+    container_name: nodo_computo_backend
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./datasets_benchmark:/app/datasets_benchmark
+    networks:
+      - data_cluster
+
+  frontend:
+    build: 
+      context: ./frontend
+    container_name: nodo_presentacion_ui
+    ports:
+      - "8501:8501"
+    networks:
+      - data_cluster
+    depends_on:
+      - backend
+
+networks:
+  data_cluster:
+    driver: bridge

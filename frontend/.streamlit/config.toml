@@ -1,0 +1,7 @@
+[theme]
+base="light"
+primaryColor="#43484C"
+backgroundColor="#FFFFFF"
+# Esta es la línea mágica que pinta la barra lateral sin bugs:
+secondaryBackgroundColor="#F99E1A"
+textColor="#1A1A1A"

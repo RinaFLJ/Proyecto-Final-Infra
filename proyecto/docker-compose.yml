@@ -1,0 +1,12 @@
+services:
+  gpu-service:
+    build:
+      context: .
+      dockerfile: Dockerfile.gpu
+    container_name: nodo_gpu_rapids
+    runtime: nvidia
+    environment:
+      - NVIDIA_VISIBLE_DEVICES=all
+    ports:
+      - "8888:8888"
+    restart: unless-stopped
